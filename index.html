@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Centro Educativo La Línea de la Concepción</title>
+  <link rel="stylesheet" href="CSS/styles.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="caja cabecera-principal">
+    <h1>Centro Educativo La Línea de la Concepción</h1>
+
+    <nav aria-label="Menú principal">
+      <a href="#oferta">Oferta</a>
+      <a href="#noticias">Noticias</a>
+      <a href="#horarios">Horarios</a>
+      <a href="#solicitud">Solicitud</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main id="contenido" class="layout">
+    <article class="caja">
+      <section id="oferta">
+        <h2>Oferta formativa</h2>
+
+        <h3>Formación Profesional</h3>
+
+        <p>
+          El centro ofrece ciclos orientados a la práctica, la empleabilidad y el desarrollo de competencias digitales.
+        </p>
+
+        <p>
+          Entre las áreas destacadas se encuentran informática, administración y servicios socioculturales.
+        </p>
+
+        <h3>Nuevo curso</h3>
+
+        <p>
+          El centro incorpora un nuevo ciclo de especialización en <strong>Desarrollo de Videojuegos</strong>,
+          orientado al diseño, programación y creación de experiencias interactivas.
+        </p>
+      </section>
+
+      <section id="noticias">
+        <h2>Noticias</h2>
+
+        <p>Estas son algunas novedades del centro educativo:</p>
+
+        <ul>
+          <li><a href="#">Jornada de puertas abiertas</a></li>
+          <li><a href="#">Taller de HTML y CSS</a></li>
+          <li><a href="#">Nueva certificación  de Desarrollo de Videojuegos disponible para el próximo curso</a></li>
+        </ul>
+      </section>
+
+      <section id="horarios">
+        <h2>Horarios de atención</h2>
+
+        <p>
+          La siguiente tabla muestra el horario de atención de los distintos departamentos.
+        </p>
+
+        <table>
+          <caption>Horario de atención al alumnado y familias</caption>
+          <thead>
+            <tr>
+              <th scope="col">Departamento</th>
+              <th scope="col">Día</th>
+              <th scope="col">Horario</th>
+              <th scope="col">Aula / Despacho</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Secretaría</td>
+              <td>Lunes a viernes</td>
+              <td>09:00 - 13:30</td>
+              <td>Despacho 1</td>
+            </tr>
+            <tr>
+              <td>Orientación</td>
+              <td>Martes y jueves</td>
+              <td>10:00 - 12:00</td>
+              <td>Despacho 3</td>
+            </tr>
+            <tr>
+              <td>Jefatura de estudios</td>
+              <td>Lunes y miércoles</td>
+              <td>11:00 - 13:00</td>
+              <td>Despacho 2</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="solicitud">
+        <h2>Solicitud de información</h2>
+
+        <p>Rellena este formulario para recibir información sobre los cursos disponibles.</p>
+
+        <form action="#" method="post">
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" name="nombre" required placeholder="Escribe tu nombre">
+
+          <label for="email">Correo electrónico</label>
+          <input type="email" id="email" name="email" required placeholder="ejemplo@correo.com">
+
+          <label for="curso">Curso de interés</label>
+          <select id="curso" name="curso">
+            <option value="asir">ASIR</option>
+            <option value="dam">DAM</option>
+            <option value="smr">SMR</option>
+            <option value="videojuegos">Desarrollo de Videojuegos</option>
+          </select>
+
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe aquí tu consulta"></textarea>
+
+          <button type="submit">Enviar solicitud</button>
+        </form>
+      </section>
+    </article>
+
+    <aside class="caja">
+      <h2 id="contacto">Contacto</h2>
+
+      <p>Email: <a href="mailto:info@centrolinea.edu">info@centrolinea.edu</a></p>
+      <p>Teléfono: <a href="tel:+34956000000">+34 956 00 00 00</a></p>
+
+      <figure>
+        <img src="img/centro.jpg" alt="Aula de informática con ordenadores" width="320">
+        <figcaption>Aula principal del centro</figcaption>
+      </figure>
+    </aside>
+  </main>
+
+  <footer class="caja">
+    <p>© 2026 Centro Educativo La Línea de la Concepción</p>
+  </footer>
+
+</body>
+</html>
